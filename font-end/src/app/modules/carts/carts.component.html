@@ -1,0 +1,17 @@
+<div class="container" style="margin-top: 8rem;">
+  <div *ngIf="setCart.length > 0">
+    <h2>Cart Items</h2>
+    <div *ngFor="let item of setCart; let i = index" class="cart-item">
+      <td>
+        <img [src]="item.imgList[0]" class="imgMenu" alt="user1">
+      </td>
+      <span class="product-name">{{ item.productName }}</span>
+      <span class="product-price">฿{{ item.price }}</span>
+      <div (click)="removeItem(i)" class="delete-button">&#8722;</div>
+    </div>
+    <div class="total-price" style="margin-top: 2rem;">
+      <h3>Total Price: ฿{{ totalPrice }}</h3>
+    </div>
+    <img [src]="link" alt="">
+  </div>
+</div>

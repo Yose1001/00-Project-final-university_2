@@ -1,0 +1,136 @@
+body {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  margin-top: 4.1rem;
+}
+
+.backgroundImg {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  background-image: url("../../../assets/img/bg-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.backgroundImg::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(14, 24, 60, 0.7);
+  z-index: 1;
+}
+
+.backgroundImg > * {
+  position: relative;
+  z-index: 2;
+}
+
+.text {
+  display: block;
+  text-align: center;
+  /* margin-top: 10%; */
+}
+
+.textSero {
+  font-size: 78px;
+  font-family: "Abril Fatface", serif;
+  color: white;
+}
+
+.span {
+  color: #ffb527;
+}
+
+.btnNextPage {
+  width: 180px;
+  margin-top: 50px;
+  background-color: #ffb527;
+  color: #fff;
+}
+
+.btnNextPage:active {
+  transform: translateY(2px);
+}
+
+.cen {
+  margin-top: 30px;
+  display: flex;
+  /* height: 100vh; */
+}
+.left,
+.right {
+  width: 50%;
+  display: flex;
+  /* align-items: center; */
+  /* justify-content: center; */
+}
+.left {
+  flex-direction: column;
+  /* background-color: #f0f0f0; */
+  gap: 45px;
+}
+.image-row {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  gap: 40px;
+}
+.image-row img {
+  width: 50%;
+  height: auto;
+}
+
+.img1 {
+  width: 280px;
+  height: 250px;
+  background-image: url("../../../assets/img/about-1.jpg");
+  background-size: cover;
+}
+
+.img2 {
+  width: 280px;
+  height: 230px;
+  margin-top: 25px;
+  background-image: url("../../../assets/img/about-2.jpg");
+  background-size: cover;
+}
+
+.img3 {
+  width: 260px;
+  height: 200px;
+  background-image: url("../../../assets/img/about-3.jpg");
+  background-size: cover;
+}
+
+.img4 {
+  width: 280px;
+  height: 250px;
+  background-image: url("../../../assets/img/about-4.jpg");
+  background-size: cover;
+}
+
+.right {
+  background-color: #ffffff;
+}
+.text-container {
+  padding: 20px;
+}
+
+.about {
+  font-family: "Aguafina Script";
+}
+
+.welcom {
+  color: #1F284C;
+  font-family: "Abril Fatface";
+}
+
+.tempor {
+  color: #1F284C;
+  font-family: "Abril Fatface";
+  font-size: 28px;
+}

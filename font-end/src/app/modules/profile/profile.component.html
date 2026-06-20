@@ -1,0 +1,41 @@
+<form [formGroup]="updateForm" (ngSubmit)="onSubmit()">
+
+	<body>
+		<div>
+			<h1 class="">ProFile User</h1>
+			<div class="form-group input-group" style="width: 400px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text"> <i class="fa fa-user"></i> </span>
+				</div>
+				<input formControlName="fristName" class="form-control" placeholder="Frist name" type="text">
+			</div>
+			<div class="form-group input-group" style="width: 400px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text"> <i class="fa fa-user"></i> </span>
+				</div>
+				<input formControlName="lastName" class="form-control" placeholder="Last name" type="text">
+			</div>
+			<div class="form-group input-group" style="width: 400px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text"> <i class="fa fa-phone"></i> </span>
+				</div>
+				<input formControlName="phone" class="form-control" placeholder="Phone number" type="text">
+			</div>
+			<div class="form-group input-group" style="width: 400px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text"> <i class="fa fa-envelope"></i> </span>
+				</div>
+				<input formControlName="age" class="form-control" placeholder="Age" type="text">
+			</div>
+			<div class="form-group input-group" style="width: 400px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text"> <i class="fa fa-user"></i> </span>
+				</div>
+				<input formControlName="userName" class="form-control" placeholder="username" type="text" readonly>
+			</div>
+			<div class="form-group" style="width: 400px;">
+				<button type="submit" class="btn btns btn-block"> Save Account </button>
+			</div>
+		</div>
+	</body>
+</form>

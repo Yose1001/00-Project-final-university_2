@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  font-family: "Kanit", sans-serif;
+}
+
+.backgroundSero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 4rem;
+  margin-right: -15px;
+  margin-left: -15px;
+  height: 70vh;
+}
+
+.colSero {
+  flex: auto;
+  max-width: 70%;
+}
+
+.cardSero {
+  background-color: #fff;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 1%;
+  padding: 1.25rem;
+}
+
+.rowTwo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.colOne {
+  flex: auto;
+  max-width: 60%;
+}
+
+.pSero {
+  margin: 1rem;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.rowSero {
+  display: flex;
+  justify-content: center;
+}
+
+.colOTwo {
+  flex: auto;
+  max-width: 43%;
+  margin: 0 20px;
+}
+
+.btnSero {
+  border-radius: 0.25rem;
+  border: 1px solid transparent;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #ffb527;
+  border-color: #d6d6d6;
+  width: 50%;
+}
+
+.btnSero:hover {
+  background-color: #2db300;
+  border-color: #2db300;
+}

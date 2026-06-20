@@ -1,0 +1,150 @@
+body {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  margin-top: 4.1rem;
+}
+
+.backgroundImg {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  background-image: url("../../../assets/img/bg-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.backgroundImg::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(14, 24, 60, 0.7);
+  z-index: 1;
+}
+
+.backgroundImg > * {
+  position: relative;
+  z-index: 2;
+}
+
+.menuBg {
+  background-color: #ffffff;
+  font-family: "Kanit", sans-serif;
+}
+
+.text {
+  display: block;
+  text-align: center;
+  /* margin-top: 10%; */
+}
+
+.textSero {
+  font-size: 78px;
+  font-family: "Abril Fatface", serif;
+  color: white;
+}
+
+.span {
+  color: #ffb527;
+}
+
+.btnNextPage {
+  width: 180px;
+  margin-top: 50px;
+  background-color: #ffb527;
+  color: #fff;
+}
+
+.btnNextPage:active {
+  transform: translateY(2px);
+}
+
+.avatar-sm {
+  width: 100px;
+  height: 90px;
+}
+
+.border-radius-lg {
+  border-radius: 4%;
+}
+
+.product-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btnAdd {
+  margin-top: 2rem;
+  color: white;
+  background-color: rgb(0, 213, 92);
+
+}
+
+.redit {
+  margin-left: 1rem;
+  width: 4rem;
+  color: white;
+  background-color: #ffb527;
+}
+
+.rDetele {
+  margin-left: 1rem;
+  width: 4rem;
+  color: white;
+  background-color: red;
+}
+
+.menuText {
+  color: #ffb527;
+  font-size: 18px;
+}
+
+.menuText1 {
+  color: black;
+  font-size: 24px;
+}
+
+.cDesc {
+  color: rgb(91, 91, 91);
+}
+
+.hr {
+  color: rgb(91, 91, 91);
+}
+
+.btngrop {
+  display: flex;
+  justify-content: center; 
+  gap: 10px; 
+  margin-top: 20px; 
+  font-family: "Kanit", sans-serif;
+}
+
+.btngrop button {
+  background-color: #ffb527; 
+  color: white;
+  border: none;
+  border-radius: 5px; 
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btngrop button:hover {
+  background-color: #cf8703;
+}
+
+.btngrop button:active {
+  background-color: #cf8703; 
+}
+
+.imgMenu {
+  width: 200px;
+  height: 190px;
+  margin-left: 20px;
+  border-radius: 2%;
+}

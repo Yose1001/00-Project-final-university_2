@@ -1,0 +1,35 @@
+<header class="navBarOne">
+  <div class="navBarTwo">
+    <div class="navbarLogo">
+      <i class="fa-solid fa-utensils logo"></i>
+      <span class="logoName">Restaurant</span>
+    </div>
+
+    <ul class="nav navTree">
+      <li><a href="home" class="nav-link px-2 menuHOME">HOME</a></li>
+      <li><a href="about" class="nav-link px-2 menuABOUT">ABOUT</a></li>
+      <li><a href="menu" class="nav-link px-2 menuMENU">MENU</a></li>
+      <!-- <li><a href="carts" class="nav-link px-2 menuMENU">CARTS</a></li> -->
+      <li *ngIf="userDetail && userDetail.roleId == 1"><a href="testimonial" class="nav-link px-2 menuTESTIMONIAL">TESTIMONIAL</a></li>
+      <li *ngIf="userDetail && userDetail.roleId == 2"><a href="bookinglist" class="nav-link px-2 menuTESTIMONIAL">BOOKINGLIST</a></li>
+      <li *ngIf="userDetail && userDetail.roleId == 1"><a href="manage-user" class="nav-link px-2 menuTESTIMONIAL">MEMBER</a></li>
+      <li *ngIf="userDetail && userDetail.roleId == 1"><a href="report" class="nav-link px-2 menuTESTIMONIAL">REPORT</a></li>
+      <li *ngIf="(userDetail && userDetail.roleId == 2 ) || !userDetail" ><a [attr.href]="userDetail ? '/booking' : '/login'" type="button" class="btn nav-link px-2 menuBOOKING">BOOKING</a></li>
+    </ul>
+
+    <div style="margin-top: 10px;" class="dropdown" *ngIf="userDetail">
+      <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+
+      </button>
+      <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+        <li><a class="dropdown-item" (click)="onUpdateProduct(userDetail.userId)">Profile</a></li>
+        <li><button class="dropdown-item" (click)="logout()">Logout</button></li>
+      </ul>
+    </div>
+
+    <div *ngIf="!userDetail">
+      <button type="button" class="btn btnLogin" [routerLink]="['/login']">LOGIN</button>
+      <button type="button" class="btn btnRegister" [routerLink]="['/register']">REGISTER</button>
+    </div>
+  </div>
+</header>

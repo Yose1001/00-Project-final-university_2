@@ -1,0 +1,24 @@
+# ---- OS ----
+.DS_Store
+
+# ---- Backend: Spring Boot / Maven ----
+back-end/target/
+*.class
+
+# ---- Backend: Eclipse/STS (machine-specific) ----
+back-end/.settings/
+back-end/.classpath
+back-end/.project
+back-end/.factorypath
+
+# ---- Frontend: Angular / Node ----
+font-end/node_modules/
+font-end/.angular/
+font-end/dist/
+font-end/tmp/
+font-end/out-tsc/
+
+# ---- Logs & local env ----
+*.log
+.env
+.env.local

@@ -1,0 +1,58 @@
+body {
+  font-family: "Kanit", sans-serif;
+  /* background-color: #f0f0f0; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  margin-top: 3em;
+}
+
+.container table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0 auto;
+    font-family: "Kanit", sans-serif;
+  }
+  
+  .table thead th {
+    background-color: #272d44; 
+    color: #fff; 
+    padding: 10px;
+    border: 1px solid #a6a6a6;
+    text-align: left;
+    font-weight: bold;
+  }
+  
+  .table tbody tr {
+    border-bottom: 1px solid #ddd;
+    cursor: pointer; 
+    background-color: #f1f1f1; 
+  }
+  
+  .table tbody td {
+    padding: 10px;
+  }
+  
+.table tbody td button {
+    padding: 8px 15px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer;
+    margin: 0 5px;
+  }
+  
+  .table tbody td button:first-child {
+    background-color: #FFC107; 
+    color: #fff;
+  }
+  
+  .table tbody td button:last-child {
+    background-color: #DC3545; 
+    color: #fff; 
+  }
+  
+  .table tbody td button:hover {
+    background-color: darken(color, 10%); 
+  }
+  

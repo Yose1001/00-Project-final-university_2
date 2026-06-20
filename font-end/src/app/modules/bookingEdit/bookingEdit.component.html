@@ -1,0 +1,60 @@
+<form [formGroup]="updateForm" (ngSubmit)="onSubmit()">
+
+  <body>
+    <div class="">
+      <div class="">
+        <h1 class="">{{title}}</h1>
+        <p class="col-lg-10 fs-4"></p>
+      </div>
+      <div class="form-group input-group" *ngIf="userDetail && userDetail.roleId == 1">
+        <div class="input-group-prepend">
+          <span class="input-group-text"> <i class="fa fa-user"></i> </span>
+        </div>
+        <input formControlName="id" class="form-control" placeholder="id" type="text" readonly>
+      </div>
+      <div class="form-group input-group" *ngIf="userDetail && userDetail.roleId == 1">
+        <div class="input-group-prepend">
+          <span class="input-group-text"> <i class="fa fa-user"></i> </span>
+        </div>
+        <select formControlName="bookingStatus" class="form-control">
+          <option value="Waiting Confirmation">Waiting Confirmation</option>
+          <option value="Success">Success</option>
+        </select>
+      </div>
+      <div class="form-group input-group" *ngIf="userDetail && userDetail.roleId == 2">
+        <div class="input-group-prepend">
+          <span class="input-group-text"> <i class="fa fa-user"></i> </span>
+        </div>
+        <input formControlName="bookingName" class="form-control" placeholder="bookingName" type="text">
+      </div>
+      <div class="form-group input-group" *ngIf="userDetail && userDetail.roleId == 2">
+        <div class="input-group-prepend">
+          <span class="input-group-text"> <i class="fa fa-phone"></i> </span>
+        </div>
+        <input formControlName="bookingPhone" class="form-control" placeholder="bookingPhone" type="text">
+      </div>
+      <div class="form-group input-group" *ngIf="userDetail && userDetail.roleId == 2">
+        <div class="input-group-prepend">
+          <span class="input-group-text"> <i class="fa fa-envelope"></i> </span>
+        </div>
+        <input formControlName="bookingEmail" class="form-control" placeholder="bookingEmail" type="text">
+      </div>
+      <div class="form-group input-group" *ngIf="userDetail && userDetail.roleId == 2">
+        <div class="input-group-prepend">
+          <span class="input-group-text"> <i class="fa fa-envelope"></i> </span>
+        </div>
+        <input formControlName="bookingDate" class="form-control" placeholder="bookingDate" type="text" readonly>
+      </div>
+      <!-- <div class="form-group input-group" *ngIf="userDetail && userDetail.roleId == 2">
+        <div class="input-group-prepend">
+          <span class="input-group-text"> <i class="fa fa-envelope"></i> </span>
+        </div>
+        <input formControlName="bookingTime" class="form-control" placeholder="bookingTime" type="text">
+      </div> -->
+      <div class="form-group">
+        <button type="submit" class="btn btns btn-block"> Save Booking </button>
+      </div>
+    </div>
+
+  </body>
+</form>

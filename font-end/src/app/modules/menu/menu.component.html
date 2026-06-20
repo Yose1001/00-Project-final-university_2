@@ -1,0 +1,74 @@
+<body>
+  <div class="backgroundImg">
+    <br><br><br><br>
+    <div class="text">
+      <h1 class="textSero">Food <span class="span">Menu</span></h1>
+      <!-- <button type="button" class="btn btnNextPage" (click)="nextPage()">NEXT PAGE</button> -->
+      <div class="">
+        <a *ngIf="userDetail && userDetail.roleId == 1" class="btn btnAdd" (click)="add()"><i
+            class="material-icons text-sm">add</i>เพิ่มสินค้า</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="btngrop">
+    <button (click)="ngOnInit()">ALL</button>
+    <button (click)="getProductsByProductTypeId(7)">Drink</button>
+    <button (click)="getProductsByProductTypeId(8)">Main_course</button>
+    <button (click)="getProductsByProductTypeId(9)">Dessert</button>
+  </div>
+
+  <div class="menuBg">
+    <div class="mt-2"></div>
+    <div style="display: flex;">
+
+      <table class="table" style="width: 50%; margin-right: 10px;">
+        <tbody>
+          <tr *ngFor="let product of productList">
+            <td>
+              <img *ngFor="let productImg of product.imgList" [src]="productImg" class="imgMenu" alt="user1">
+            </td>
+            <td class="align-middle">
+              <div class="product-container">
+                <h6 class="menuText1">{{product.productName}}</h6>
+                <span class="font-weight-bold menuText">฿{{product.price}}</span>
+              </div>
+              <hr class="hr">
+              <p class="font-weight-bold cDesc">{{product.productDesc}}</p>
+            </td>
+            <td class="align-middle text-center">
+              <!-- <button class="btn bg-gradient-success" (click)="onDetail(product.productId)">ดูรายละเอียดสินค้า</button> -->
+              <!-- <button class="btn redit" (click)="onAddToCart(product)">เพิ่มสินค้า</button> -->
+              <button *ngIf="userDetail && userDetail.roleId == 1" class="btn redit" (click)="onUpdateProduct(product.productId)">แก้ไข</button>
+              <button *ngIf="userDetail && userDetail.roleId == 1" class="btn rDetele" style="margin-top: 10px;" (click)="onDeleteProduct(product.productId)">ลบ</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table class="table" style="width: 50%; margin-left: 10px;">
+        <tbody>
+          <tr *ngFor="let product of productList">
+            <td>
+              <img *ngFor="let productImg of product.imgList" [src]="productImg" class="imgMenu" alt="user1">
+            </td>
+            <td class="align-middle">
+              <div class="product-container">
+                <h6 class="menuText1">{{product.productName}}</h6>
+                <span class="font-weight-bold menuText">฿{{product.price}}</span>
+              </div>
+              <hr class="hr">
+              <p class="font-weight-bold cDesc">{{product.productDesc}}</p>
+            </td>
+            <td class="align-middle text-center">
+              <button *ngIf="userDetail && userDetail.roleId == 1" class="btn redit" (click)="onUpdateProduct(product.productId)">แก้ไข</button>
+              <button *ngIf="userDetail && userDetail.roleId == 1" class="btn rDetele" style="margin-top: 10px;" (click)="onDeleteProduct(product.productId)">ลบ</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+
+</body>

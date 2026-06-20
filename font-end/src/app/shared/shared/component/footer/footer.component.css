@@ -1,0 +1,16 @@
+footer {
+  position: auto;
+  /* bottom: 0px; */
+  width: 100%;
+  color: white;
+  background-color: #272d44;
+  font-family: "Kanit", sans-serif;
+}
+
+.maTp {
+  padding-top: 1rem;
+}
+
+.colorYello {
+  color: #ffb527;
+}

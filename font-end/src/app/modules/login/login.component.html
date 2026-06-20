@@ -1,0 +1,51 @@
+<body>
+<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+  <div class="backgroundSero">
+    <div class="colSero">
+      <div class="cardSero">
+        <div class="rowTwo">
+          <div class="colOne">
+
+            <p class="pSero">Login Form</p>
+            <hr>
+            <br>
+
+            <div class="rowSero">
+              <div class="colOTwo">
+                <div class="form-group input-group">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">
+                      <i class="fa fa-user"></i>
+                    </span>
+                  </div>
+                  <input class="form-control" formControlName="userName" placeholder="username" type="text" />
+                </div>
+              </div>
+            </div>
+
+            <div class="rowSero">
+              <div class="colOTwo">
+                <div class="form-group input-group">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">
+                      <i class="fa fa-lock"></i>
+                    </span>
+                  </div>
+                  <input class="form-control" formControlName="password" placeholder="password"
+                    type="password" />
+                </div>
+              </div>
+            </div>
+            <br>
+
+            <div class="form-group rowSero">
+              <button type="submit" class="btnSero">Login</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</form>
+</body>
