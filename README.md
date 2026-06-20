@@ -1,13 +1,13 @@
-# 00-Project-final-university_2 — BookingCar (RMU-IT)
+# 00-Project-final-university_2 — ระบบจองคิวร้านอาหาร / Restaurant Queue Booking (RMU-IT)
 
-ระบบจองรถ (car booking) แบบ full-stack — โปรเจคจบมหาวิทยาลัย
+ระบบจองคิวร้านอาหาร (restaurant queue booking) แบบ full-stack — โปรเจคจบมหาวิทยาลัย
 
 | ส่วน | เทคโนโลยี |
 |------|-----------|
 | **font-end** | Angular 15 (Angular Material, Bootstrap 5, PrimeNG, ng-bootstrap, SweetAlert2) |
 | **back-end** | Spring Boot 3.2.5, Spring Data JPA, MySQL 8, OpenPDF / Apache POI, Spring Mail |
 
-ฟีเจอร์: login / register, จัดการผู้ใช้ (manage user), สินค้า/รถ (product), ตะกร้า (cart), รายงาน PDF/Excel
+ฟีเจอร์: login / register, จัดการผู้ใช้ (manage user), เมนูอาหาร (product), ตะกร้า (cart), รายงาน PDF/Excel
 
 ---
 
