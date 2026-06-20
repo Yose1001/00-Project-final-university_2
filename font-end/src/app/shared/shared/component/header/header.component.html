@@ -11,10 +11,10 @@
       <li><a href="menu" class="nav-link px-2 menuMENU">MENU</a></li>
       <!-- <li><a href="carts" class="nav-link px-2 menuMENU">CARTS</a></li> -->
       <li *ngIf="userDetail && userDetail.roleId == 1"><a href="testimonial" class="nav-link px-2 menuTESTIMONIAL">TESTIMONIAL</a></li>
-      <li *ngIf="userDetail && userDetail.roleId == 2"><a href="bookinglist" class="nav-link px-2 menuTESTIMONIAL">BOOKINGLIST</a></li>
+      <li *ngIf="userDetail && userDetail.roleId == 3"><a href="bookinglist" class="nav-link px-2 menuTESTIMONIAL">BOOKINGLIST</a></li>
       <li *ngIf="userDetail && userDetail.roleId == 1"><a href="manage-user" class="nav-link px-2 menuTESTIMONIAL">MEMBER</a></li>
       <li *ngIf="userDetail && userDetail.roleId == 1"><a href="report" class="nav-link px-2 menuTESTIMONIAL">REPORT</a></li>
-      <li *ngIf="(userDetail && userDetail.roleId == 2 ) || !userDetail" ><a [attr.href]="userDetail ? '/booking' : '/login'" type="button" class="btn nav-link px-2 menuBOOKING">BOOKING</a></li>
+      <li *ngIf="(userDetail && userDetail.roleId == 3 ) || !userDetail" ><a [attr.href]="userDetail ? '/booking' : '/login'" type="button" class="btn nav-link px-2 menuBOOKING">BOOKING</a></li>
     </ul>
 
     <div style="margin-top: 10px;" class="dropdown" *ngIf="userDetail">
