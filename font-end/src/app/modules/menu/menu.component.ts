@@ -151,7 +151,7 @@ export class MenuComponent implements OnInit {
             product.imgList = []
             product.productType = this.productTypeList.filter((x: any) => x.productTypeId == product.productTypeId);
             console.log("id" , product)
-            this.callService.getProductImgByProductId(product.id).subscribe((res) => {
+            this.callService.getProductImgByProductId(product.productId).subscribe((res) => {
               if (res.data) {
                 this.productImgList = res.data
                 console.log(this.productImgList)

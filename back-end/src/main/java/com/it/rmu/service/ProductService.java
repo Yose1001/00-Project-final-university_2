@@ -155,6 +155,35 @@ public class ProductService {
 		return response;
 	}
 	
+	public List<ProductResponseModel> getProductsByProductTypeId(Integer productTypeId) {
+
+		List<ProductResponseModel> response = null;
+
+		List<ProductEntity> entitys = productRepository.findByProductTypeId(productTypeId);
+
+		if(null != entitys) {
+			response = new ArrayList<>();
+			for(ProductEntity product : entitys) {
+
+				ProductResponseModel object = new ProductResponseModel();
+
+				object.setProductId(product.getId());
+				object.setProductName(product.getProductName());
+				object.setProductDesc(product.getProductDesc());
+				object.setProductTypeId(product.getProductTypeId());
+				object.setPrice(product.getPrice());
+				object.setQuantity(product.getQuantity());
+				object.setStatus(product.getStatus());
+
+				response.add(object);
+			}
+
+		}
+
+		return response;
+
+	}
+
 	public List<ProductTypeResponseModel> getProductTypeAll(){
 		List<ProductTypeResponseModel> response = null;
 		

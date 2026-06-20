@@ -31,7 +31,7 @@ public class ProductImgEntity {
 	private String productImgName;
 	
 	@Lob
-	@Column(name = "product_img_data")
+	@Column(name = "product_img_data", columnDefinition = "LONGBLOB")
     private byte[] productImgData;
 	
 	@Column(name = "status")

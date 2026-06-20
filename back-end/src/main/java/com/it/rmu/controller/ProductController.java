@@ -82,10 +82,27 @@ public class ProductController {
 	@GetMapping("/getAll")
 	public ResponseModel getAll() {
 		ResponseModel response = new ResponseModel();
-		
+
 		try {
 			// service
 			response.setData(productService.getAll());
+			response.setStatus("SUCCESS");
+		} catch (Exception e) {
+			// TODO: handle exception
+			response.setStatus("ERROR");
+			response.setMessage(e.getMessage());
+		}
+
+		return response;
+	}
+
+	@GetMapping("/getProductsByProductTypeId")
+	public ResponseModel getProductsByProductTypeId(@RequestParam(name = "productTypeId") Integer productTypeId) {
+		ResponseModel response = new ResponseModel();
+
+		try {
+			// service
+			response.setData(productService.getProductsByProductTypeId(productTypeId));
 			response.setStatus("SUCCESS");
 		} catch (Exception e) {
 			// TODO: handle exception
